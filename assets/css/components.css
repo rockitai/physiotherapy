@@ -665,3 +665,6 @@
   display: inline-flex; align-self: flex-start; align-items: center; min-height: 44px; margin-block: 18px 6px; padding: 0 18px;
   border: 1px solid var(--line); border-radius: 999px; font-size: var(--text-sm); font-weight: 600; color: var(--plum-700);
 }
+
+/* Built by RockIT: own full-width line under the footer bottom row */
+.site-footer__credits.rockit-credit { flex-basis: 100%; margin-inline-start: 0; text-align: center; font-size: .85em; }
